@@ -1,0 +1,20 @@
+{
+  "name": "cf_units",
+  "package": "cf-units",
+  "version": "1.0.0",
+  "title": "مكتبة cf_units — مكتبة cf_units للغة APL للغة APL",
+  "description": "مكتبة cf_units للغة APL. كلمات عربية للغة APL تلف حزمة cf_units.",
+  "entry": "cf_units_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cf-units"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cf_units"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cf_units"
+}
